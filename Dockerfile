@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/hi/go@sha256:d102826b2d627635411154751b76b1dedcd174fc07c94e34bb82cfbcd752bc8a AS builder
+FROM registry.access.redhat.com/hi/go@sha256:3ef26f53f0f56788f9da89d4637c300c0abce373c1003fcded53f7718df9e128 AS builder
 
 WORKDIR /workspace
 
